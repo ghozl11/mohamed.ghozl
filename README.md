@@ -9,6 +9,9 @@ A static site with no build step. Open `index.html` or serve the folder with Git
 - `assets/img/`: photos by section; `assets/textures/`: Earth textures (NASA Blue Marble and Black Marble)
 - `assets/docs/`: WIC initiative PDF; `assets/video/`: CNC digital-twin clip
 
+## Live site
+https://ghozl11.github.io/mohamed.ghozl/
+
 ## Deploy
 GitHub Pages: Settings, Pages, deploy from branch `main`, folder `/` (root). `.nojekyll` is included.
 

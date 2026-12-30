@@ -7,6 +7,8 @@ A static site with no build step. Open `index.html` or serve the folder with Git
 - `assets/css/site.css`: base styles; `assets/css/sections.css`: section styles
 - `assets/js/hero.js`, `projects.js` (workshop projects and programme data), `sections.js` (nav, video embeds, lightbox), `globe.js` (Three.js globe)
 - `assets/img/`: photos by section; `assets/textures/`: Earth textures (NASA Blue Marble and Black Marble)
+- `reports/`: one page per impact report, with its text version; `assets/reports/`: report pages as images; `assets/js/flipbook.js` and `assets/css/flipbook.css`: the page-turning viewer
+- `sitemap.xml`: pages for search engines, update it when a page is added
 - `assets/docs/`: WIC initiative PDF; `assets/video/`: CNC digital-twin clip
 
 ## Live site

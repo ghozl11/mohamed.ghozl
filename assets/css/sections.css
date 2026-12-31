@@ -75,3 +75,4 @@
 .path{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--va,#58c27d)}.path li{padding:0 0 18px 22px}.path li::before{top:4px;left:-7px}
 .rgrid,.nscreens{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.nav .nm{display:none}.nl{overflow-x:auto;min-width:0;flex:1;white-space:nowrap;scrollbar-width:none;gap:18px;font-size:.875rem}.nl::-webkit-scrollbar{display:none}.nl{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:24px}.pbtn{width:68px;height:68px;margin:-34px 0 0 -34px}.pbtn::after{left:27px;top:20px;border-left-width:20px;border-top-width:14px;border-bottom-width:14px}.logos img{height:32px}}
+#development .sub{margin-bottom:40px}.gh .sub{margin-bottom:24px}
